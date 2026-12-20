@@ -2,7 +2,7 @@
 
 [versions]
 java = "25"
-folia-api = "26.3.build.8-stable"
+folia-api = "26.3.build.31-stable"
 packetevents = "2.14.0"
 worlds = "4.5.1"
 bettermodel = "3.6.0"
